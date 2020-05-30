@@ -4,7 +4,7 @@
  * value1:等级加成
  * value2:固定值
  * value3:属性加成
-* 描述：造成（value1*技能等级 + value2 + value3*属性值）的伤害
+* 描述：造成（value1 * 技能等级 + value2 + value3 * 属性值）的伤害
 
 ## 序号：2
 * 名称：MOVE
