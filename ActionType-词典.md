@@ -258,10 +258,6 @@
 * 名称：KNGHT_GUARD
 * 参数：
 
-## 序号：71
-* 名称：KNGHT_GUARD
-* 参数：
-
 ## 序号：72
 * 名称：DAMAGE_CUT
 * 参数：
